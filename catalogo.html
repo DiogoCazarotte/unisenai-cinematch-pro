@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineMatch Pro - Minha Videoteca</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <h1 class="logo">🎬 CineMatch <span>Pro</span></h1>
+      <nav class="menu">
+        <ul>
+          <li><a href="index.html">Cadastro</a></li>
+          <li><a href="catalogo.html" class="ativo">Videoteca</a></li>
+          <li><a href="https://www.imdb.com/chart/top/" target="_blank" rel="noopener">Sugestões</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container layout-catalogo">
+    <section class="secao-catalogo">
+      <h2>Minha Videoteca</h2>
+      <p class="subtitulo">Todos os filmes que você cadastrou estão reunidos aqui.</p>
+
+      <div id="lista-filmes" class="grid-filmes">
+        <!-- Os cards de filmes serão injetados aqui via JavaScript -->
+      </div>
+
+      <p id="vazio" class="mensagem-vazio" hidden>
+        Nenhum filme cadastrado ainda. Vá até a página de <a href="index.html">Cadastro</a> e adicione o primeiro!
+      </p>
+    </section>
+
+    <aside class="painel-estatisticas">
+      <h3>📊 Estatísticas</h3>
+      <div class="estatistica">
+        <span class="estatistica-valor" id="total-filmes">0</span>
+        <span class="estatistica-rotulo">Filmes catalogados</span>
+      </div>
+      <div class="estatistica">
+        <span class="estatistica-valor" id="total-minutos">0</span>
+        <span class="estatistica-rotulo">Minutos assistidos</span>
+      </div>
+      <div class="estatistica">
+        <span class="estatistica-valor" id="total-horas">0</span>
+        <span class="estatistica-rotulo">Horas equivalentes</span>
+      </div>
+      <div class="estatistica">
+        <span class="estatistica-valor" id="media-notas">0</span>
+        <span class="estatistica-rotulo">Nota média</span>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>CineMatch Pro &copy; 2026 - Projeto Acadêmico SENAI</p>
+    </div>
+  </footer>
+
+  <script src="js/display.js"></script>
+</body>
+</html>
